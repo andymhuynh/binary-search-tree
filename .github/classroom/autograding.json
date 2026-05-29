@@ -1,0 +1,34 @@
+{
+  "tests": [
+    {
+      "name": "BST Section 1 Unit tests",
+      "setup": "cmake .; make BSTestSection1",
+      "run": "./BSTestSection1",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 60
+    },
+    {
+      "name": "BST Section 2 Unit tests",
+      "setup": "cmake .; make BSTestSection2",
+      "run": "./BSTestSection2",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 40
+    },
+    {
+      "name": "BST Section 3 Unit tests",
+      "setup": "cmake .; make BSTestSection3",
+      "run": "./BSTestSection3",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 5,
+      "points": 20
+    }
+  ]
+}

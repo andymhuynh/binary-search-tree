@@ -1,0 +1,16 @@
+Binary Search Trees are fun!
+Time taken for putItem: 12 microseconds
+Time taken for getItem: 3 microseconds
+Time taken for deleteItem: 5 microseconds
+List of Customers:
+1. Abbe Gajownik (2721-HG5ezb9eqs6)
+2. Lem Wicks (3163-HGh6nvgynun)
+3. Jenna Henkmann (3401-HGht3tozf4w)
+4. Symon Trunks (3555-HGce0op0cvp)
+5. Cosette Foot (5197-HG846xdci0j)
+6. Orlan Kingsland (5654-HGhos49yowz)
+7. Dell Braithwaite (6338-HG88pt03c0j)
+8. Karna Blencoe (9026-HGfrmkk965s)
+9. Sibelle Gissop (9154-HG9nqnqo3ov)
+10. Jobyna Valiant (9601-HGj0rzzd3sl)
+Total Customers in the List = 10
